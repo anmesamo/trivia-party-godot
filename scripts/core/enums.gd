@@ -1,0 +1,37 @@
+class_name Enums
+
+## The turn/round state machine driving GameManager.
+enum GameState {
+	SETUP,
+	AWAITING_TRIVIA,
+	WAITING_FOR_ROLL,
+	MOVING,
+	RESOLVING_TILE,
+	AWAITING_EVENT_REVEAL,
+	TURN_COMPLETE,
+	GAME_OVER,
+}
+
+enum DiceMode {
+	VIRTUAL,
+	MANUAL,
+}
+
+enum TileType {
+	START,
+	NORMAL,
+	GOOD_EVENT,
+	BAD_EVENT,
+	GOAL,
+}
+
+enum EventEffectType {
+	MOVE_FORWARD,
+	MOVE_BACKWARD,
+	SKIP_NEXT_TURN,
+	EXTRA_TURN,
+	SWAP_WITH_NEAREST_AHEAD,
+	SWAP_WITH_FURTHEST_BEHIND,
+	MOVE_TO_LEADER,
+	TIME_LIMIT_NEXT_QUESTION,
+}
